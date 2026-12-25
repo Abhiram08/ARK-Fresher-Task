@@ -3,7 +3,7 @@
 ## Task 2.1: Deep Residual Learning (ResNet)
 A short summary of the paper: why very deep plain networks are
 harder to train, and how residual (skip) connections help.
-- Report: `task-2.1/`
+- Report: `Task 2.1/`
 
 ## Task 2.2: Smart Meter Reading on the Edge
 An INT8 YOLO11n locks on to a fixed 7-segment display. The segments
@@ -12,11 +12,11 @@ the lock is lost.
 
 | File | Contents |
 |---|---|
-| `task-2.2/phase0.pdf` | CNNs, transfer learning, INT8 quantisation |
-| `task-2.2/report.pdf` | Architecture document |
-| `task-2.2/training.ipynb` | Training, blocked split, INT8 export |
-| `task-2.2/meter_reader.ipynb` | Lock-on and segment reading |
-| `task-2.2/best_int8.tflite` | Quantised model |
+| `Task 2.2/Phase 0.pdf` | CNNs, transfer learning, INT8 quantisation |
+| `Task 2.2/Report.pdf` | Architecture document |
+| `Task 2.2/training.ipynb` | Training, blocked split, INT8 export |
+| `Task 2.2/meter_reader.ipynb` | Lock-on and segment reading |
+| `Task 2.2/best_int8.tflite` | Quantised model |
 
 ### Results
 | Measure | Value |

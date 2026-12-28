@@ -41,8 +41,8 @@ compare two frames with ORB feature matching.
 
 | File | Contents |
 |---|---|
-| `Task 2.3/task23.py` | All the code |
-| `Task 2.3/Task_2_3.pdf` | Report |
+| `Task 2.3/task2.3.py` | All the code |
+| `Task 2.3/Task 2.3.pdf` | Report |
 | `Task 2.3/flow.mp4` | Optical flow video |
 | `Task 2.3/flow_frame.png` | One frame with flow arrows |
 | `Task 2.3/left_runner.png`, `right_runner.png` | Trajectory of each runner |

@@ -58,5 +58,5 @@ compare two frames with ORB feature matching.
 | Zoom between frames 188 and 212 | 1.35 |
 
 ### Running
-Put the task video next to `task23.py` as `video.mp4`, then run
-`python task23.py`. Needs OpenCV, NumPy and Matplotlib.
+Put the task video next to `task2.3.py` as `video.mp4`, then run
+`python task2.3.py`. Needs OpenCV, NumPy and Matplotlib.

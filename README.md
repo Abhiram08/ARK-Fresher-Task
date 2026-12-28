@@ -34,8 +34,29 @@ made from 11 pictures with added noise and flicker.
 Open the notebooks in Google Colab. The dataset is not included,
 and the Google Drive paths need to be changed to your own.
 
-## Task 2.3: Optical Flow (in progress)
-- Lucas-Kanade sparse optical flow from scratch
-- Trajectories of the two moving subjects
-- Collision point prediction
-- Feature matching between two images
+## Task 2.3: Optical Flow from Scratch
+Pyramidal Lucas-Kanade written from scratch, then used to remove
+camera motion, track two runners, predict their collision and
+compare two frames with ORB feature matching.
+
+| File | Contents |
+|---|---|
+| `Task 2.3/task23.py` | All the code |
+| `Task 2.3/Task_2_3.pdf` | Report |
+| `Task 2.3/flow.mp4` | Optical flow video |
+| `Task 2.3/flow_frame.png` | One frame with flow arrows |
+| `Task 2.3/left_runner.png`, `right_runner.png` | Trajectory of each runner |
+| `Task 2.3/collision.png` | Predicted collision point |
+| `Task 2.3/matching.png` | Feature matches, frames 188 and 212 |
+
+### Results
+| Measure | Value |
+|---|---|
+| Points passing forward-backward check (first pair) | 79 / 100 |
+| Predicted / real collision frame | 237 / about 232 |
+| Matches: tried, ratio test, RANSAC | 979, 245, 219 |
+| Zoom between frames 188 and 212 | 1.35 |
+
+### Running
+Put the task video next to `task23.py` as `video.mp4`, then run
+`python task23.py`. Needs OpenCV, NumPy and Matplotlib.

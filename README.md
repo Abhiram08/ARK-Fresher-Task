@@ -17,6 +17,7 @@ the lock is lost.
 | `Task 2.2/training.ipynb` | Training, blocked split, INT8 export |
 | `Task 2.2/meter_reader.ipynb` | Lock-on and segment reading |
 | `Task 2.2/best_int8.tflite` | Quantised model |
+| `Task 2.2/outputs/` | Training curves and segment spot images |
 
 ### Results
 | Measure | Value |
@@ -60,3 +61,11 @@ compare two frames with ORB feature matching.
 ### Running
 Put the task video next to `task2.3.py` as `video.mp4`, then run
 `python task2.3.py`. Needs OpenCV, NumPy and Matplotlib.
+
+## Tools used
+- Python, Google Colab, Google Drive
+- Ultralytics YOLO11, LiteRT (TensorFlow Lite)
+- OpenCV, NumPy, Matplotlib
+- LaTeX for the reports
+- Claude (AI assistant): help with writing and understanding the
+  code

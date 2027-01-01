@@ -2,7 +2,7 @@
 ARK Fresher Selection Task 2.3: Optical Flow from Scratch
 
 Put the task video next to this file as video.mp4, then run:
-    python task23.py
+    python task2.3.py
 
 Outputs: flow.mp4, flow_frame.png, collision.png, left_runner.png,
 right_runner.png, matching.png
